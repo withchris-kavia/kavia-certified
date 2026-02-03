@@ -1,43 +1,43 @@
 {
   "version": "1.0",
   "project_root": "/home/kavia/workspace/code-generation",
-  "last_updated": "2026-02-03T07:01:22.997161Z",
-  "sessions_count": 130,
+  "last_updated": "2026-02-03T07:17:24.303406Z",
+  "sessions_count": 226,
   "totals": {
-    "documents_generated": 171,
-    "files_edited": 2239,
+    "documents_generated": 363,
+    "files_edited": 5599,
     "loc": {
-      "added": 67574,
-      "removed": 583,
-      "net": 66991
+      "added": 169142,
+      "removed": 1639,
+      "net": 167503
     },
-    "total_cost": 33.5905653
+    "total_cost": 80.28189252
   },
   "agent_costs": {
     "PlanningAgent": 0.0,
-    "CodeWritingAgent": 736.62752165,
+    "CodeWritingAgent": 2887.60491845,
     "TestCodeWritingAgent": 0.0,
     "TestExecutionAgent": 0.0,
     "BugFixingAndVerificationAgent": 0.0,
     "QuestionAnsweringAgent": 0.0,
     "DocumentationAgent": 0.0,
-    "GeneralistAgent": 476.4039106,
+    "GeneralistAgent": 2515.586961,
     "DesignExtractionAgent": 0.0,
     "FigmaExtractionAgent": 0.0,
     "WebsiteExtractionAgent": 0.0,
-    "others": 238.60228102,
-    "KnowledgeDiff": 8.0174396
+    "others": 1381.35719794,
+    "KnowledgeDiff": 58.8527132
   },
   "features": {
     "build": {
-      "code_generation": 107,
+      "code_generation": 203,
       "bug_fixing": 0,
       "test_generation": 0,
       "test_execution": 0,
       "figma_extraction": 0,
       "documentation": 0,
       "image_extraction": 0,
-      "research": 171,
+      "research": 392,
       "website_extraction": 0,
       "code_analysis": 0,
       "document_analysis": 0,
@@ -59,17 +59,17 @@
   },
   "project_types": {
     "counts": {
-      "Web Apps": 130
+      "Web Apps": 226
     },
     "sessions_per_platform": {
-      "web": 130,
-      "database": 130,
-      "backend": 130
+      "web": 226,
+      "database": 226,
+      "backend": 226
     },
     "sessions_per_framework": {
-      "postgresql": 130,
-      "fastapi": 130,
-      "nextjs": 130
+      "postgresql": 226,
+      "fastapi": 226,
+      "nextjs": 226
     },
     "unique_platforms_seen": [
       "backend",

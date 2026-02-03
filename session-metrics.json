@@ -26,20 +26,20 @@
   "project_type": "Web Apps",
   "agent_costs": {
     "PlanningAgent": 0.0,
-    "CodeWritingAgent": 14.95673465,
+    "CodeWritingAgent": 29.70170105,
     "TestCodeWritingAgent": 0.0,
     "TestExecutionAgent": 0.0,
     "BugFixingAndVerificationAgent": 0.0,
     "QuestionAnsweringAgent": 0.0,
     "DocumentationAgent": 0.0,
-    "GeneralistAgent": 12.29590215,
+    "GeneralistAgent": 31.62042465,
     "DesignExtractionAgent": 0.0,
     "FigmaExtractionAgent": 0.0,
     "WebsiteExtractionAgent": 0.0,
-    "KnowledgeDiff": 0.2782362,
-    "others": 6.0596923
+    "KnowledgeDiff": 0.7756506,
+    "others": 18.18411622
   },
-  "total_cost": 0.45434872,
+  "total_cost": 0.56706032,
   "features": {
     "build": {
       "code_generation": 1,
@@ -49,7 +49,7 @@
       "figma_extraction": 0,
       "documentation": 0,
       "image_extraction": 0,
-      "research": 2,
+      "research": 3,
       "website_extraction": 0,
       "code_analysis": 0,
       "document_analysis": 0,
