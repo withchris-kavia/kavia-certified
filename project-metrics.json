@@ -1,43 +1,43 @@
 {
   "version": "1.0",
   "project_root": "/home/kavia/workspace/code-generation",
-  "last_updated": "2026-02-03T06:53:52.502288Z",
-  "sessions_count": 85,
+  "last_updated": "2026-02-03T07:01:22.997161Z",
+  "sessions_count": 130,
   "totals": {
-    "documents_generated": 81,
-    "files_edited": 664,
+    "documents_generated": 171,
+    "files_edited": 2239,
     "loc": {
-      "added": 19964,
-      "removed": 88,
-      "net": 19876
+      "added": 67574,
+      "removed": 583,
+      "net": 66991
     },
-    "total_cost": 14.60981785
+    "total_cost": 33.5905653
   },
   "agent_costs": {
     "PlanningAgent": 0.0,
-    "CodeWritingAgent": 215.6319284,
+    "CodeWritingAgent": 736.62752165,
     "TestCodeWritingAgent": 0.0,
     "TestExecutionAgent": 0.0,
     "BugFixingAndVerificationAgent": 0.0,
     "QuestionAnsweringAgent": 0.0,
     "DocumentationAgent": 0.0,
-    "GeneralistAgent": 98.86122985,
+    "GeneralistAgent": 476.4039106,
     "DesignExtractionAgent": 0.0,
     "FigmaExtractionAgent": 0.0,
     "WebsiteExtractionAgent": 0.0,
-    "others": 68.17538762,
-    "KnowledgeDiff": 0.6263966
+    "others": 238.60228102,
+    "KnowledgeDiff": 8.0174396
   },
   "features": {
     "build": {
-      "code_generation": 62,
+      "code_generation": 107,
       "bug_fixing": 0,
       "test_generation": 0,
       "test_execution": 0,
       "figma_extraction": 0,
       "documentation": 0,
       "image_extraction": 0,
-      "research": 81,
+      "research": 171,
       "website_extraction": 0,
       "code_analysis": 0,
       "document_analysis": 0,
@@ -59,17 +59,17 @@
   },
   "project_types": {
     "counts": {
-      "Web Apps": 85
+      "Web Apps": 130
     },
     "sessions_per_platform": {
-      "web": 85,
-      "database": 85,
-      "backend": 85
+      "web": 130,
+      "database": 130,
+      "backend": 130
     },
     "sessions_per_framework": {
-      "postgresql": 85,
-      "fastapi": 85,
-      "nextjs": 85
+      "postgresql": 130,
+      "fastapi": 130,
+      "nextjs": 130
     },
     "unique_platforms_seen": [
       "backend",
