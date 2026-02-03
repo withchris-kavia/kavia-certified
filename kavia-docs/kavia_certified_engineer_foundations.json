@@ -1,0 +1,696 @@
+<!--
+MongoDB Document Metadata:
+- Original File Path: kavia-docs/kavia_certified_engineer_foundations.json
+- Operation: write
+- Timestamp: 2026-01-30T17:01:45.984237+00:00
+- Restored At: 2026-02-03T06:39:30.238174+00:00
+- Task ID: cmb7136238
+-->
+
+<!--
+MongoDB Document Metadata:
+- Original File Path: docs/course_modules/kavia_certified_engineer_foundations.json
+- Operation: write
+- Timestamp: 2026-01-30T15:18:04.906579+00:00
+- Restored At: 2026-01-30T16:41:23.545014+00:00
+- Task ID: cgb8571dc5
+-->
+
+{
+  "course": {
+    "id": "kavia-certified-engineer-foundations-and-workflows",
+    "title": "Kavia Certified Engineer: Foundations and Workflows",
+    "overview": "This course introduces Kavia and the practical workflows Kavia Certified Engineers use to understand customer needs, ingest codebases, and accelerate delivery of architecture, user stories, tests, and project artifacts. Learners progress from conceptual foundations to hands-on, repeatable use cases that mirror real project work in an LMS setting. The modules emphasize clear communication, structured outputs, and quality checks that reduce iteration time without introducing external service requirements.",
+    "total_duration_minutes": 680
+  },
+  "modules": [
+    {
+      "id": "what-kavia-is",
+      "title": "What Kavia is",
+      "description": "This module defines what Kavia is, what problems it is designed to solve, and the core concepts a certified engineer must understand before using it in a workflow. It establishes shared vocabulary so that later modules can focus on execution rather than terminology.",
+      "learning_objectives": [
+        "Define Kavia in practical terms and explain the outcomes it supports for engineering teams.",
+        "Identify the core interaction model and what types of inputs and outputs Kavia works with.",
+        "Distinguish Kavia’s responsibilities from adjacent tools and processes in a typical software lifecycle."
+      ],
+      "prerequisites": [],
+      "estimated_duration_minutes": 45,
+      "lesson_outline": [
+        {
+          "id": "kavia-definition-and-scope",
+          "title": "Definition and scope",
+          "summary": "Clarifies what Kavia is and the scope of tasks it can support in an engineering workflow, focusing on outputs rather than marketing claims.",
+          "duration_minutes": 15,
+          "videoUrl": "https://commondatastorage.googleapis.com/gtv-videos-bucket/sample/BigBuckBunny.mp4"
+        },
+        {
+          "id": "core-concepts-and-vocabulary",
+          "title": "Core concepts and vocabulary",
+          "summary": "Introduces key concepts such as workflows, artifacts, and structured outputs that will be used throughout the course.",
+          "duration_minutes": 15,
+          "videoUrl": "https://commondatastorage.googleapis.com/gtv-videos-bucket/sample/BigBuckBunny.mp4"
+        },
+        {
+          "id": "where-kavia-fits",
+          "title": "Where Kavia fits in an engineering process",
+          "summary": "Explains how Kavia complements existing development practices, including planning, design, implementation, and verification stages.",
+          "duration_minutes": 15,
+          "videoUrl": "https://commondatastorage.googleapis.com/gtv-videos-bucket/sample/BigBuckBunny.mp4"
+        }
+      ],
+      "key_terms": [
+        "workflow",
+        "artifact",
+        "structured output",
+        "iteration loop",
+        "requirements",
+        "context"
+      ],
+      "assessment": [
+        {
+          "type": "short_answer",
+          "question": "In one or two sentences, describe what Kavia is and what kind of outputs a team should expect from it.",
+          "correct_answer": "Kavia is a workflow-oriented assistant that uses provided context to generate structured engineering outputs such as explanations, plans, designs, and other artifacts; teams should expect clear, usable deliverables rather than generic advice."
+        },
+        {
+          "type": "multiple_choice",
+          "question": "Which statement best describes Kavia’s role?",
+          "choices": [
+            "A replacement for a version control system",
+            "A workflow assistant that produces structured engineering artifacts from context",
+            "A hosted database service for storing project data",
+            "A CI tool that runs builds and deployments automatically"
+          ],
+          "correct_answer": "A workflow assistant that produces structured engineering artifacts from context"
+        }
+      ],
+      "resources": [
+        {
+          "title": "Course glossary (placeholder)",
+          "url": "https://example.com/kavia-course/glossary"
+        }
+      ]
+    },
+    {
+      "id": "how-kavia-can-help-you",
+      "title": "How Kavia can help you",
+      "description": "This module focuses on the value Kavia provides across common engineering activities such as understanding a codebase, turning ambiguous input into actionable tasks, and producing artifacts with consistent structure. Learners map Kavia’s capabilities to their day-to-day responsibilities to set expectations for later hands-on modules.",
+      "learning_objectives": [
+        "Explain how Kavia reduces iteration time by improving clarity and structure of outputs.",
+        "Identify scenarios where Kavia can accelerate planning, design, testing, and documentation work.",
+        "Describe how to provide context to Kavia to get higher-quality results."
+      ],
+      "prerequisites": [
+        "Completion of the module \"What Kavia is\""
+      ],
+      "estimated_duration_minutes": 50,
+      "lesson_outline": [
+        {
+          "id": "value-across-the-lifecycle",
+          "title": "Value across the engineering lifecycle",
+          "summary": "Connects Kavia’s outputs to stages like discovery, design, implementation, and verification.",
+          "duration_minutes": 20,
+          "videoUrl": "https://commondatastorage.googleapis.com/gtv-videos-bucket/sample/BigBuckBunny.mp4"
+        },
+        {
+          "id": "inputs-that-improve-results",
+          "title": "Inputs that improve results",
+          "summary": "Discusses what context to provide and how specificity affects the usefulness of generated artifacts.",
+          "duration_minutes": 15,
+          "videoUrl": "https://commondatastorage.googleapis.com/gtv-videos-bucket/sample/BigBuckBunny.mp4"
+        },
+        {
+          "id": "setting-expectations-and-guardrails",
+          "title": "Setting expectations and guardrails",
+          "summary": "Covers limitations and how to validate outputs so Kavia supports, rather than replaces, sound engineering judgment.",
+          "duration_minutes": 15,
+          "videoUrl": "https://commondatastorage.googleapis.com/gtv-videos-bucket/sample/BigBuckBunny.mp4"
+        }
+      ],
+      "key_terms": [
+        "context quality",
+        "iteration",
+        "deliverable",
+        "validation",
+        "workflow step"
+      ],
+      "assessment": [
+        {
+          "type": "short_answer",
+          "question": "Name two engineering activities where Kavia can help and briefly explain how.",
+          "correct_answer": "Examples include architecture drafting (producing initial HLD/LLD structure from requirements) and test planning (deriving unit test cases from code behavior and edge cases), both accelerating first-pass deliverables."
+        },
+        {
+          "type": "multiple_choice",
+          "question": "What typically improves Kavia’s output quality the most?",
+          "choices": [
+            "Using shorter prompts with fewer details",
+            "Providing relevant context and desired output structure",
+            "Asking the same question repeatedly without changes",
+            "Avoiding any mention of constraints"
+          ],
+          "correct_answer": "Providing relevant context and desired output structure"
+        }
+      ],
+      "resources": [
+        {
+          "title": "Prompting checklist (placeholder)",
+          "url": "https://example.com/kavia-course/prompting-checklist"
+        }
+      ]
+    },
+    {
+      "id": "overview-of-our-usp",
+      "title": "Overview of our USP",
+      "description": "This module summarizes the differentiators that make Kavia valuable for certified engineers, focusing on consistency, structured outputs, and workflow alignment. Learners also practice translating these differentiators into language that is meaningful to stakeholders without over-promising.",
+      "learning_objectives": [
+        "Summarize Kavia’s differentiators in a way that is specific and outcome-focused.",
+        "Explain why structured artifacts matter for teams operating at scale.",
+        "Apply USP messaging to common stakeholder questions while staying accurate."
+      ],
+      "prerequisites": [
+        "Completion of the module \"How Kavia can help you\""
+      ],
+      "estimated_duration_minutes": 45,
+      "lesson_outline": [
+        {
+          "id": "usp-in-engineering-terms",
+          "title": "USP in engineering terms",
+          "summary": "Frames the USP in terms of repeatability, quality, and reduced ambiguity in outputs.",
+          "duration_minutes": 15,
+          "videoUrl": "https://commondatastorage.googleapis.com/gtv-videos-bucket/sample/BigBuckBunny.mp4"
+        },
+        {
+          "id": "structured-artifacts-and-consistency",
+          "title": "Structured artifacts and consistency",
+          "summary": "Explains how consistent structures enable review, reuse, and easier integration into team processes.",
+          "duration_minutes": 15,
+          "videoUrl": "https://commondatastorage.googleapis.com/gtv-videos-bucket/sample/BigBuckBunny.mp4"
+        },
+        {
+          "id": "talking-to-stakeholders",
+          "title": "Talking to stakeholders without over-claiming",
+          "summary": "Practices describing benefits with clear boundaries and validation steps.",
+          "duration_minutes": 15,
+          "videoUrl": "https://commondatastorage.googleapis.com/gtv-videos-bucket/sample/BigBuckBunny.mp4"
+        }
+      ],
+      "key_terms": [
+        "USP",
+        "structured artifacts",
+        "repeatability",
+        "stakeholder messaging",
+        "constraints"
+      ],
+      "assessment": [
+        {
+          "type": "multiple_choice",
+          "question": "Which phrasing best aligns with a credible USP message?",
+          "choices": [
+            "Kavia guarantees bug-free software with no review needed.",
+            "Kavia helps teams produce structured engineering artifacts faster, which can reduce iteration time when outputs are validated.",
+            "Kavia replaces all engineering roles on a project.",
+            "Kavia works without any input context."
+          ],
+          "correct_answer": "Kavia helps teams produce structured engineering artifacts faster, which can reduce iteration time when outputs are validated."
+        }
+      ],
+      "resources": [
+        {
+          "title": "USP one-pager (placeholder)",
+          "url": "https://example.com/kavia-course/usp"
+        }
+      ]
+    },
+    {
+      "id": "understanding-customer-needs-and-speaking-on-that",
+      "title": "Understanding customer needs and speaking on that",
+      "description": "This module teaches how to interpret customer needs and communicate them clearly in engineering terms. Learners practice converting ambiguous stakeholder requests into explicit constraints, acceptance criteria, and measurable outcomes that guide Kavia-assisted workflows.",
+      "learning_objectives": [
+        "Elicit and restate customer needs as actionable engineering requirements.",
+        "Identify assumptions, constraints, and unknowns that must be resolved.",
+        "Communicate needs back to customers in a clear, verifiable format."
+      ],
+      "prerequisites": [
+        "Completion of the module \"Overview of our USP\""
+      ],
+      "estimated_duration_minutes": 70,
+      "lesson_outline": [
+        {
+          "id": "from-needs-to-requirements",
+          "title": "From customer needs to engineering requirements",
+          "summary": "Shows how to translate needs into requirements, constraints, and expected outcomes.",
+          "duration_minutes": 25,
+          "videoUrl": "https://commondatastorage.googleapis.com/gtv-videos-bucket/sample/BigBuckBunny.mp4"
+        },
+        {
+          "id": "assumptions-and-open-questions",
+          "title": "Assumptions and open questions",
+          "summary": "Introduces a practical method for surfacing unknowns and documenting assumptions transparently.",
+          "duration_minutes": 20,
+          "videoUrl": "https://commondatastorage.googleapis.com/gtv-videos-bucket/sample/BigBuckBunny.mp4"
+        },
+        {
+          "id": "communicating-back-with-clarity",
+          "title": "Communicating back with clarity",
+          "summary": "Practices concise summaries and confirmation questions to ensure alignment before execution.",
+          "duration_minutes": 25,
+          "videoUrl": "https://commondatastorage.googleapis.com/gtv-videos-bucket/sample/BigBuckBunny.mp4"
+        }
+      ],
+      "key_terms": [
+        "requirements",
+        "constraints",
+        "assumptions",
+        "acceptance criteria",
+        "stakeholder alignment",
+        "scope"
+      ],
+      "assessment": [
+        {
+          "type": "short_answer",
+          "question": "What is one example of an assumption you might document when a customer request is ambiguous, and why is it important?",
+          "correct_answer": "An example assumption is that the feature must work for existing user roles without new permissions; documenting it is important so stakeholders can confirm or correct it before implementation and rework."
+        },
+        {
+          "type": "multiple_choice",
+          "question": "Which element best helps make a need verifiable?",
+          "choices": [
+            "A broad statement like “make it better”",
+            "Acceptance criteria that define success conditions",
+            "A list of unrelated technical terms",
+            "A promise to decide later"
+          ],
+          "correct_answer": "Acceptance criteria that define success conditions"
+        }
+      ],
+      "resources": [
+        {
+          "title": "Customer needs worksheet (placeholder)",
+          "url": "https://example.com/kavia-course/customer-needs-worksheet"
+        }
+      ]
+    },
+    {
+      "id": "code-ingestion",
+      "title": "Code ingestion",
+      "description": "This module explains how code ingestion works as the foundation for Kavia-assisted analysis and artifact generation. Learners focus on how to provide repository context, how to identify relevant files, and how to avoid missing critical dependencies or constraints.",
+      "learning_objectives": [
+        "Explain what code ingestion is and why it matters for downstream outputs.",
+        "Identify the minimum information needed to analyze a codebase responsibly.",
+        "Describe strategies for locating relevant files and interfaces in a repository."
+      ],
+      "prerequisites": [
+        "Completion of the module \"Understanding customer needs and speaking on that\""
+      ],
+      "estimated_duration_minutes": 70,
+      "lesson_outline": [
+        {
+          "id": "what-ingestion-means",
+          "title": "What ingestion means in practice",
+          "summary": "Defines the ingestion process and what information is captured or referenced during analysis.",
+          "duration_minutes": 20,
+          "videoUrl": "https://commondatastorage.googleapis.com/gtv-videos-bucket/sample/BigBuckBunny.mp4"
+        },
+        {
+          "id": "finding-entry-points",
+          "title": "Finding entry points and key files",
+          "summary": "Covers practical techniques for identifying the core components, APIs, and configuration files that shape behavior.",
+          "duration_minutes": 25,
+          "videoUrl": "https://commondatastorage.googleapis.com/gtv-videos-bucket/sample/BigBuckBunny.mp4"
+        },
+        {
+          "id": "constraints-and-safety",
+          "title": "Constraints and safety during ingestion",
+          "summary": "Discusses how to respect constraints, avoid external service requirements, and capture assumptions about runtime environments.",
+          "duration_minutes": 25,
+          "videoUrl": "https://commondatastorage.googleapis.com/gtv-videos-bucket/sample/BigBuckBunny.mp4"
+        }
+      ],
+      "key_terms": [
+        "code ingestion",
+        "entry point",
+        "dependency",
+        "interface",
+        "repository structure",
+        "constraints"
+      ],
+      "assessment": [
+        {
+          "type": "short_answer",
+          "question": "List two types of files that often serve as key entry points during code ingestion and explain why.",
+          "correct_answer": "Examples include an application entry file (it defines startup and routing) and configuration files like package manifests or environment config (they define dependencies and runtime constraints)."
+        }
+      ],
+      "resources": [
+        {
+          "title": "Ingestion checklist (placeholder)",
+          "url": "https://example.com/kavia-course/ingestion-checklist"
+        }
+      ]
+    },
+    {
+      "id": "kavia-chat-walkthrough",
+      "title": "Kavia Chat walkthrough",
+      "description": "This module provides a guided walkthrough of a chat-based workflow using Kavia. Learners practice structuring prompts, requesting specific artifacts, and iterating responsibly with validation steps so outputs remain aligned with the project context.",
+      "learning_objectives": [
+        "Structure prompts that specify goals, constraints, and expected output formats.",
+        "Use follow-up questions to resolve ambiguity and improve artifact quality.",
+        "Apply a lightweight validation routine to confirm outputs match the provided context."
+      ],
+      "prerequisites": [
+        "Completion of the module \"Code ingestion\""
+      ],
+      "estimated_duration_minutes": 60,
+      "lesson_outline": [
+        {
+          "id": "prompt-structure-basics",
+          "title": "Prompt structure basics",
+          "summary": "Explains a repeatable prompt pattern: context, task, constraints, and output schema.",
+          "duration_minutes": 20,
+          "videoUrl": "https://commondatastorage.googleapis.com/gtv-videos-bucket/sample/BigBuckBunny.mp4"
+        },
+        {
+          "id": "iterating-with-feedback",
+          "title": "Iterating with feedback",
+          "summary": "Shows how to tighten scope, request deltas, and prevent unnecessary rewrites.",
+          "duration_minutes": 20,
+          "videoUrl": "https://commondatastorage.googleapis.com/gtv-videos-bucket/sample/BigBuckBunny.mp4"
+        },
+        {
+          "id": "validation-and-sanity-checks",
+          "title": "Validation and sanity checks",
+          "summary": "Introduces simple checks to confirm outputs are consistent with files, APIs, and constraints.",
+          "duration_minutes": 20,
+          "videoUrl": "https://commondatastorage.googleapis.com/gtv-videos-bucket/sample/BigBuckBunny.mp4"
+        }
+      ],
+      "key_terms": [
+        "prompt structure",
+        "constraints",
+        "iteration",
+        "validation",
+        "delta update"
+      ],
+      "assessment": [
+        {
+          "type": "multiple_choice",
+          "question": "Which prompt element most directly reduces irrelevant output?",
+          "choices": [
+            "Leaving requirements unspecified",
+            "Stating constraints and the desired output structure",
+            "Asking for “anything useful”",
+            "Avoiding mention of the existing codebase"
+          ],
+          "correct_answer": "Stating constraints and the desired output structure"
+        },
+        {
+          "type": "short_answer",
+          "question": "What is one example of a validation step you should perform after receiving an output that references code files?",
+          "correct_answer": "Verify that referenced files actually exist in the repository and that the described behavior matches what those files implement."
+        }
+      ],
+      "resources": [
+        {
+          "title": "Prompt templates (placeholder)",
+          "url": "https://example.com/kavia-course/prompt-templates"
+        }
+      ]
+    },
+    {
+      "id": "create-hld-and-lld-diagram",
+      "title": "Create HLD and LLD diagram",
+      "description": "This module teaches how to create and interpret high-level design (HLD) and low-level design (LLD) diagrams as structured artifacts. Learners focus on representing components, data flow, and integration points clearly so the diagrams can guide implementation and review.",
+      "learning_objectives": [
+        "Differentiate HLD from LLD and explain when each is appropriate.",
+        "Model core components and data flow in a way that supports engineering decisions.",
+        "Use diagram outputs to identify missing requirements, risky dependencies, and integration assumptions."
+      ],
+      "prerequisites": [
+        "Completion of the module \"Kavia Chat walkthrough\""
+      ],
+      "estimated_duration_minutes": 85,
+      "lesson_outline": [
+        {
+          "id": "hld-vs-lld",
+          "title": "HLD vs LLD",
+          "summary": "Defines the purpose and audience of each diagram type and what level of detail is expected.",
+          "duration_minutes": 20,
+          "videoUrl": "https://commondatastorage.googleapis.com/gtv-videos-bucket/sample/BigBuckBunny.mp4"
+        },
+        {
+          "id": "building-a-clear-hld",
+          "title": "Building a clear HLD",
+          "summary": "Focuses on system boundaries, major components, and integration points with minimal implementation detail.",
+          "duration_minutes": 30,
+          "videoUrl": "https://commondatastorage.googleapis.com/gtv-videos-bucket/sample/BigBuckBunny.mp4"
+        },
+        {
+          "id": "deriving-an-lld",
+          "title": "Deriving an LLD from the HLD",
+          "summary": "Shows how to break components into modules, interfaces, and responsibilities without over-specifying.",
+          "duration_minutes": 35,
+          "videoUrl": "https://commondatastorage.googleapis.com/gtv-videos-bucket/sample/BigBuckBunny.mp4"
+        }
+      ],
+      "key_terms": [
+        "HLD",
+        "LLD",
+        "component",
+        "data flow",
+        "integration point",
+        "interface"
+      ],
+      "assessment": [
+        {
+          "type": "multiple_choice",
+          "question": "Which is the best description of an HLD?",
+          "choices": [
+            "A diagram listing every function and variable in the codebase",
+            "A diagram that focuses on major components, boundaries, and integrations",
+            "A user interface mockup for the frontend only",
+            "A database backup script"
+          ],
+          "correct_answer": "A diagram that focuses on major components, boundaries, and integrations"
+        },
+        {
+          "type": "short_answer",
+          "question": "Name one risk you can detect early by reviewing an HLD or LLD diagram.",
+          "correct_answer": "You can detect unclear integration ownership, such as a missing API contract between services, which can cause late-stage rework."
+        }
+      ],
+      "resources": [
+        {
+          "title": "Diagramming conventions (placeholder)",
+          "url": "https://example.com/kavia-course/diagramming-conventions"
+        }
+      ]
+    },
+    {
+      "id": "create-and-understand-a-user-story-bug-use-case-1",
+      "title": "Create and understand a user story/bug - Use case 1",
+      "description": "This module trains learners to create and interpret a user story or bug report that is precise enough to implement and verify. The focus is on scope, acceptance criteria, and clear reproduction details so that Kavia-assisted outputs remain actionable and testable.",
+      "learning_objectives": [
+        "Write a user story with clear value, scope, and acceptance criteria.",
+        "Create a bug report with reproduction steps, expected vs actual behavior, and impact.",
+        "Identify missing details that block implementation or verification."
+      ],
+      "prerequisites": [
+        "Completion of the module \"Create HLD and LLD diagram\""
+      ],
+      "estimated_duration_minutes": 70,
+      "lesson_outline": [
+        {
+          "id": "user-story-structure",
+          "title": "User story structure",
+          "summary": "Covers a practical story format and how to keep scope constrained and verifiable.",
+          "duration_minutes": 25,
+          "videoUrl": "https://commondatastorage.googleapis.com/gtv-videos-bucket/sample/BigBuckBunny.mp4"
+        },
+        {
+          "id": "bug-reporting-basics",
+          "title": "Bug reporting basics",
+          "summary": "Explains reproduction steps, environment details, and expected vs actual results.",
+          "duration_minutes": 25,
+          "videoUrl": "https://commondatastorage.googleapis.com/gtv-videos-bucket/sample/BigBuckBunny.mp4"
+        },
+        {
+          "id": "quality-checks-and-edge-cases",
+          "title": "Quality checks and edge cases",
+          "summary": "Introduces quick checks for ambiguity, missing acceptance criteria, and untestable requirements.",
+          "duration_minutes": 20,
+          "videoUrl": "https://commondatastorage.googleapis.com/gtv-videos-bucket/sample/BigBuckBunny.mp4"
+        }
+      ],
+      "key_terms": [
+        "user story",
+        "bug report",
+        "acceptance criteria",
+        "reproduction steps",
+        "scope",
+        "edge case"
+      ],
+      "assessment": [
+        {
+          "type": "short_answer",
+          "question": "What are two essential elements that make a bug report verifiable?",
+          "correct_answer": "Clear reproduction steps and a comparison of expected behavior versus actual behavior; together they allow someone else to confirm the issue consistently."
+        },
+        {
+          "type": "multiple_choice",
+          "question": "Which acceptance criteria is best?",
+          "choices": [
+            "The feature should be nice and fast.",
+            "Users should like the experience.",
+            "When a user completes action X, the system stores result Y and displays confirmation Z.",
+            "We will decide what success means later."
+          ],
+          "correct_answer": "When a user completes action X, the system stores result Y and displays confirmation Z."
+        }
+      ],
+      "resources": [
+        {
+          "title": "User story template (placeholder)",
+          "url": "https://example.com/kavia-course/user-story-template"
+        }
+      ]
+    },
+    {
+      "id": "generating-unit-test-use-case-2",
+      "title": "Generating unit test- Use case 2",
+      "description": "This module focuses on generating unit test plans and cases from a defined behavior or implementation context. Learners practice identifying test boundaries, selecting representative cases, and ensuring tests remain deterministic and aligned with constraints.",
+      "learning_objectives": [
+        "Explain what a unit test should validate and what it should avoid.",
+        "Derive test cases from behavior, edge cases, and failure modes.",
+        "Describe how to keep unit tests deterministic and maintainable."
+      ],
+      "prerequisites": [
+        "Completion of the module \"Create and understand a user story/bug - Use case 1\""
+      ],
+      "estimated_duration_minutes": 70,
+      "lesson_outline": [
+        {
+          "id": "unit-test-scope",
+          "title": "Unit test scope and boundaries",
+          "summary": "Defines what belongs in unit tests versus integration tests and how to isolate dependencies.",
+          "duration_minutes": 25,
+          "videoUrl": "https://commondatastorage.googleapis.com/gtv-videos-bucket/sample/BigBuckBunny.mp4"
+        },
+        {
+          "id": "test-case-derivation",
+          "title": "Deriving test cases",
+          "summary": "Covers deriving cases from normal paths, edge cases, and error handling behavior.",
+          "duration_minutes": 25,
+          "videoUrl": "https://commondatastorage.googleapis.com/gtv-videos-bucket/sample/BigBuckBunny.mp4"
+        },
+        {
+          "id": "determinism-and-maintainability",
+          "title": "Determinism and maintainability",
+          "summary": "Explains stable fixtures, predictable inputs, and clear assertions to reduce flaky tests.",
+          "duration_minutes": 20,
+          "videoUrl": "https://commondatastorage.googleapis.com/gtv-videos-bucket/sample/BigBuckBunny.mp4"
+        }
+      ],
+      "key_terms": [
+        "unit test",
+        "test boundary",
+        "fixture",
+        "mock",
+        "assertion",
+        "edge case"
+      ],
+      "assessment": [
+        {
+          "type": "multiple_choice",
+          "question": "Which is the best unit test characteristic?",
+          "choices": [
+            "It depends on a live external service to pass.",
+            "It is deterministic and validates a small unit of behavior.",
+            "It requires manual steps to execute.",
+            "It changes production data."
+          ],
+          "correct_answer": "It is deterministic and validates a small unit of behavior."
+        },
+        {
+          "type": "short_answer",
+          "question": "Give one example of an edge case you would include in unit tests for input validation logic.",
+          "correct_answer": "An empty string or null input that should be rejected with a clear error outcome is a common edge case for validation logic."
+        }
+      ],
+      "resources": [
+        {
+          "title": "Unit test checklist (placeholder)",
+          "url": "https://example.com/kavia-course/unit-test-checklist"
+        }
+      ]
+    },
+    {
+      "id": "manifest-generation-use-case-3",
+      "title": "Manifest Generation - Use case 3",
+      "description": "This module introduces manifest generation as a structured way to summarize project artifacts, configurations, and deliverables for repeatable workflows. Learners practice producing a manifest that is clear, auditable, and usable by an LMS or engineering team without requiring external services.",
+      "learning_objectives": [
+        "Explain what a manifest is and what information it should contain in an engineering workflow.",
+        "Produce a structured manifest that summarizes modules, artifacts, and constraints.",
+        "Identify validation checks to ensure the manifest reflects actual project state."
+      ],
+      "prerequisites": [
+        "Completion of the module \"Generating unit test- Use case 2\""
+      ],
+      "estimated_duration_minutes": 85,
+      "lesson_outline": [
+        {
+          "id": "manifest-purpose-and-scope",
+          "title": "Manifest purpose and scope",
+          "summary": "Defines what belongs in a manifest and how it supports repeatability and review.",
+          "duration_minutes": 25,
+          "videoUrl": "https://commondatastorage.googleapis.com/gtv-videos-bucket/sample/BigBuckBunny.mp4"
+        },
+        {
+          "id": "manifest-structure",
+          "title": "Designing a manifest structure",
+          "summary": "Walks through choosing fields, consistent identifiers, and how to represent relationships between artifacts.",
+          "duration_minutes": 30,
+          "videoUrl": "https://commondatastorage.googleapis.com/gtv-videos-bucket/sample/BigBuckBunny.mp4"
+        },
+        {
+          "id": "validation-and-upkeep",
+          "title": "Validation and upkeep",
+          "summary": "Covers verification steps and how to keep manifests up-to-date as a project evolves.",
+          "duration_minutes": 30,
+          "videoUrl": "https://commondatastorage.googleapis.com/gtv-videos-bucket/sample/BigBuckBunny.mp4"
+        }
+      ],
+      "key_terms": [
+        "manifest",
+        "structured data",
+        "artifact inventory",
+        "validation",
+        "traceability"
+      ],
+      "assessment": [
+        {
+          "type": "short_answer",
+          "question": "What is one benefit of using a structured manifest rather than a free-form summary?",
+          "correct_answer": "A structured manifest is easier to validate and consume programmatically, making it more reliable for tracking artifacts and supporting repeatable workflows."
+        },
+        {
+          "type": "multiple_choice",
+          "question": "Which field is most critical for traceability in a manifest?",
+          "choices": [
+            "Random inspirational quote",
+            "Unique, stable identifiers for items",
+            "A long paragraph with no structure",
+            "An external service API key"
+          ],
+          "correct_answer": "Unique, stable identifiers for items"
+        }
+      ],
+      "resources": [
+        {
+          "title": "Manifest example (placeholder)",
+          "url": "https://example.com/kavia-course/manifest-example"
+        }
+      ]
+    }
+  ]
+}

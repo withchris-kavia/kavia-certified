@@ -1,0 +1,21 @@
+When generating an architecture document, it must strictly follow a single predefined structure and should not include any extra sections or explanations beyond what is listed below. The content should be clear, concise, and focused only on system design.
+
+Title – Name of the system or module
+
+Overview – Brief summary of the system and its purpose
+
+Architecture Diagram – High-level structural view (described, not embedded)
+
+Core Components – Key components and their responsibilities
+
+Data Flow – How data moves between components
+
+Integration Points – External services, APIs, or dependencies
+
+Technology Stack – Frameworks, libraries, and tools used
+
+Key Design Decisions – Important architectural choices and reasoning
+
+Scalability & Performance – How the system handles growth and load
+
+Security Considerations – Authentication, authorization, and data protection

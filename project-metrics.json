@@ -1,0 +1,92 @@
+{
+  "version": "1.0",
+  "project_root": "/home/kavia/workspace/code-generation",
+  "last_updated": "2026-02-03T06:53:52.502288Z",
+  "sessions_count": 85,
+  "totals": {
+    "documents_generated": 81,
+    "files_edited": 664,
+    "loc": {
+      "added": 19964,
+      "removed": 88,
+      "net": 19876
+    },
+    "total_cost": 14.60981785
+  },
+  "agent_costs": {
+    "PlanningAgent": 0.0,
+    "CodeWritingAgent": 215.6319284,
+    "TestCodeWritingAgent": 0.0,
+    "TestExecutionAgent": 0.0,
+    "BugFixingAndVerificationAgent": 0.0,
+    "QuestionAnsweringAgent": 0.0,
+    "DocumentationAgent": 0.0,
+    "GeneralistAgent": 98.86122985,
+    "DesignExtractionAgent": 0.0,
+    "FigmaExtractionAgent": 0.0,
+    "WebsiteExtractionAgent": 0.0,
+    "others": 68.17538762,
+    "KnowledgeDiff": 0.6263966
+  },
+  "features": {
+    "build": {
+      "code_generation": 62,
+      "bug_fixing": 0,
+      "test_generation": 0,
+      "test_execution": 0,
+      "figma_extraction": 0,
+      "documentation": 0,
+      "image_extraction": 0,
+      "research": 81,
+      "website_extraction": 0,
+      "code_analysis": 0,
+      "document_analysis": 0,
+      "query": 0
+    },
+    "plan": {
+      "requirement_analysis": 0,
+      "architecture_specs": 0,
+      "design_specs": 0,
+      "interface_specs": 0,
+      "test_planning": 0,
+      "document_creation": 0
+    },
+    "inspect": {
+      "code_analysis": 0,
+      "document_generation": 0,
+      "deep_analysis": 0
+    }
+  },
+  "project_types": {
+    "counts": {
+      "Web Apps": 85
+    },
+    "sessions_per_platform": {
+      "web": 85,
+      "database": 85,
+      "backend": 85
+    },
+    "sessions_per_framework": {
+      "postgresql": 85,
+      "fastapi": 85,
+      "nextjs": 85
+    },
+    "unique_platforms_seen": [
+      "backend",
+      "database",
+      "web"
+    ],
+    "unique_frameworks_seen": [
+      "fastapi",
+      "nextjs",
+      "postgresql"
+    ]
+  },
+  "sessions_index": [
+    {
+      "session_id": "cfc12cc4-6685-4e07-ab28-21926b61e27f",
+      "metrics_path": "/home/kavia/workspace/code-generation/session-metrics.json",
+      "created_at": "2026-02-03T06:39:41.630330Z"
+    }
+  ]
+}
